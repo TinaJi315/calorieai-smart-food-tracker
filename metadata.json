@@ -1,0 +1,8 @@
+
+{
+  "name": "CalorieAI - Smart Food Tracker",
+  "description": "A health and fitness application that uses Gemini AI to identify food from photos, calculate calories, and track daily nutritional goals.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
